@@ -29,6 +29,8 @@ To let the Arduino know when to flash the LED's, we have to install the "Time"
 ## Step 5: write the Arduino code
 To let the LED know what to do, we have to write the Arduino code. First create a new Arduino file, then paste the code below.
 
+```
+
 #include <Adafruit_NeoPixel.h>
 #include <TimeLib.h>
 
@@ -67,5 +69,7 @@ void setColor(uint32_t color) {
   }
   strip.show();
 }
-````
 
+```
+
+ubk
