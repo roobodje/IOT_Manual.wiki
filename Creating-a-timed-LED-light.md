@@ -6,8 +6,26 @@ Welcome to this manual. In this manual I will teach you step by step how to crea
 * LED-strip
 * Breadboard and jumper wires
 * Computer with the Arduino IDE installed
+![Add a heading-7](https://github.com/roobodje/IOT_Manual/assets/118179204/49fabd9a-6407-43e0-a2a9-745426b45128)
+
 
 ## Step 2: connecting LED-strip
 Connect the Neopixel LED strip to the digital pin on the Arduino in the D5 pin. Make sure to connect the power (VCC), ground (GND), and data (DI) wires correctly.
 ![Add a heading-6](https://github.com/roobodje/IOT_Manual/assets/118179204/56d401d0-723f-436b-97e1-cfdc7127ee18)
+
+## Step 3: install Neopixel libraries
+To connect your code with the lights on the LED-strip, we have to install the "Neopixel Library"
+* Open the Arduino IDE and go to "Sketch" > "Include Library" > "Manage Libraries."
+* Search for "Adafruit Neopixel" and install it.
+![Add a heading-8](https://github.com/roobodje/IOT_Manual/assets/118179204/71db900a-2dd1-49f3-9fb7-2dc23f408a86)
+
+## Step 4: install Time libraries
+To let the Arduino know when to flash the LED's, we have to install the "Time"
+* Open the Arduino IDE and go to "Sketch" > "Include Library" > "Manage Libraries."
+* Search for "Time" and install it.
+![Add a heading-9](https://github.com/roobodje/IOT_Manual/assets/118179204/be48901f-edc0-4324-a4d4-35fc694e1401)
+
+
+## Step 5: write the Arduino code
+To let the LED know what to do, we have to write the Arduino code. 
 
