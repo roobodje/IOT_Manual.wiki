@@ -1,5 +1,5 @@
 ## Introduction
-Welcome to this manual. In this manual I will teach you step by step how to create a LED light with a timer. For instance, let the LED flash green every day at 18.00. 
+Welcome to this manual. In this manual I will teach you step by step how to create a LED light with a timer. For instance, let the LEDs become red every day at 18.00 for exactly 1 minute. 
 
 ## Step 1: requirements
 * Arduino ESP8266 
@@ -79,3 +79,5 @@ Connect the Arduino to your computer and upload the code.
 
 ## Step 7: testing
 Good work! You are done. You can now wait for the time you typed in, and see the LED turn red for 1 minute. Make sure to keep the Arduino connected to a power source.
+
+![IMG_4783](https://github.com/roobodje/IOT_Manual/assets/118179204/a68b17c6-21c8-47e6-8dcf-c79c8d7d7af5)
