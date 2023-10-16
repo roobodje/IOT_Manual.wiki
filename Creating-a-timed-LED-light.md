@@ -34,8 +34,8 @@ To let the LED know what to do, we have to write the Arduino code. First create 
 #include <Adafruit_NeoPixel.h>
 #include <TimeLib.h>
 
-#define PIN            6  // De pin waaraan de NeoPixel-strip is aangesloten
-#define NUM_PIXELS     60  // Het aantal pixels op de strip
+#define PIN            D5  // De pin waaraan de NeoPixel-strip is aangesloten
+#define NUM_PIXELS     18  // Het aantal pixels op de strip
 
 Adafruit_NeoPixel strip = Adafruit_NeoPixel(NUM_PIXELS, PIN, NEO_GRB + NEO_KHZ800);
 
@@ -71,5 +71,11 @@ void setColor(uint32_t color) {
 }
 
 ```
+![Add a heading-10](https://github.com/roobodje/IOT_Manual/assets/118179204/280b5f88-6454-4730-b97d-19dd444c9953)
 
-ubk
+## Step 6: uploading the code
+Connect the Arduino to your computer and upload the code.
+![Add a heading-11](https://github.com/roobodje/IOT_Manual/assets/118179204/df13e1fb-841d-44ed-9984-8d6c082ce7ee)
+
+## Step 7: testing
+Good work! You are done. You can now wait for the time you typed in, and see the LED turn red for 1 minute. Make sure to keep the Arduino connected to a power source.
