@@ -27,5 +27,45 @@ To let the Arduino know when to flash the LED's, we have to install the "Time"
 
 
 ## Step 5: write the Arduino code
-To let the LED know what to do, we have to write the Arduino code. 
+To let the LED know what to do, we have to write the Arduino code. First create a new Arduino file, then paste the code below.
+
+#include <Adafruit_NeoPixel.h>
+#include <TimeLib.h>
+
+#define PIN            6  // De pin waaraan de NeoPixel-strip is aangesloten
+#define NUM_PIXELS     60  // Het aantal pixels op de strip
+
+Adafruit_NeoPixel strip = Adafruit_NeoPixel(NUM_PIXELS, PIN, NEO_GRB + NEO_KHZ800);
+
+// Tijd voor in- en uitschakelen van de ledstrip
+const int ON_HOUR = 18;   // Het uur waarop de strip moet inschakelen (0-23)
+const int ON_MINUTE = 0;   // De minuut waarop de strip moet inschakelen (0-59)
+const int OFF_MINUTE = 1;  // Het aantal minuten dat de strip aan blijft
+
+void setup() {
+  strip.begin();
+  strip.show();  // Initialisatie, schakelt alle pixels uit
+}
+
+void loop() {
+  // Haal de huidige tijd op
+  int currentHour = hour();
+  int currentMinute = minute();
+  
+  if (currentHour == ON_HOUR && currentMinute >= ON_MINUTE && currentMinute < (ON_MINUTE + OFF_MINUTE)) {
+    // Het is tijd om de ledstrip in te schakelen
+    setColor(strip.Color(255, 0, 0)); // Rood
+  } else {
+    // Het is buiten de inschakelperiode, schakel de ledstrip uit
+    setColor(strip.Color(0, 0, 0)); // Uit
+  }
+}
+
+void setColor(uint32_t color) {
+  for(int i=0; i<strip.numPixels(); i++) {
+    strip.setPixelColor(i, color);
+  }
+  strip.show();
+}
+````
 
